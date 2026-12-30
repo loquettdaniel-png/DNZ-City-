@@ -1,2 +1,2 @@
-{ "name": "dois-lados", "private": true, "type": "module", "scripts": { "build": "esbuild src/main.js --bundle --minify --format=esm --outfile=game.js --alias:three/addons=./node_modules/three/examples/jsm" },
+{ "name": "corrida", "private": true, "type": "module", "scripts": { "build": "esbuild src/main.js --bundle --minify --format=esm --outfile=game.js --alias:three/addons=./node_modules/three/examples/jsm" },
   "devDependencies": { "three": "0.188.0", "esbuild": "^0.24.0" } }

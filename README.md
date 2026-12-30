@@ -1,6 +1,6 @@
-# DNZ City
+# DNZ Racing
 
-Jogo de cidade 3D para celular e PC. Você é o prefeito: construa ruas, casas, comércio e indústria, leve água, energia, polícia e hospital, e faça sua cidade ser a mais rica da região.
+Jogo de corrida 3D para celular e PC. Campeonato com 3 pistas, 5 rivais, torcida, garagem com 3 carros, cores e melhorias.
 
 Jogar: https://loquettdaniel-png.github.io/DNZ-City-/
 
